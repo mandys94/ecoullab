@@ -13,14 +13,5 @@ Open `index.html` in a browser.
 5. Select the `main` branch and `/ (root)`, then save.
 6. GitHub will provide the published URL after deployment.
 
-## Before publishing
-Search `index.html` for square-bracket placeholders and replace them:
-- `[Department / Institution]`, `[City, Country]`
-- `your.email@institution.edu`
-- The sample publication titles, authors, years and links
-- The generic group description
-
-Update the research areas to match the lab's actual programme. The current text is intentionally broad draft copy, not a claim about established projects or results.
-
 ## Visual identity
 The palette uses deep blue-black (`#101b33`) on warm white (`#f7f7f4`), with muted grey dividers. Fonts are Manrope and DM Mono via Google Fonts; if the visitor is offline, browser fallback fonts are used.
